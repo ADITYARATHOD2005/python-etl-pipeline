@@ -1,0 +1,6 @@
+order_id,order_date,customer,amount,region
+1001,2024-11-01,Ravi,1200,South
+1002,2024-11-02,Anita,850,North
+1003,2024-11-02,Rahul,,East
+1004,2024-11-03,Priya,1500,South
+1005,2024-11-03,Amit,700,West
